@@ -38,5 +38,4 @@ function findTaskById(id: number): Task | undefined {
   return tasks.find(task => task.id === id);
 }
 
-console.log("Completed Tasks: ", getCompletedTasks());
-console.log("Task with ID 2: ", findTaskById(2));
+
