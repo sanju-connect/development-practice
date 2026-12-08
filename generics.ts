@@ -68,7 +68,7 @@ function getProperty<T, K extends keyof T>(
   return object[key];
 }
 
-const student = {
+const studentt = {
   id: 101,
   name: "Sanju",
   course: "BCA"
@@ -77,5 +77,31 @@ const student = {
 console.log(getProperty(student, "name"));
 console.log(getProperty(student, "course"));
 console.log(getProperty(student, "id"));
+
+type Person = {
+  name: string;
+};
+
+type Student = Person & {
+  course: string;
+};
+
+const student: Student = {
+  name: "Sanju",
+  course: "BCA"
+};
+
+
+type UpdateTask = Partial<Task>;
+
+const update: UpdateTask = {
+  title: "Learn React"
+};
+
+type TaskPreview = Pick<Task, "id" | "title">;
+
+type NewTask = Omit<Task, "id">;
+
+type ReadonlyTask = Readonly<Task>;
 
 
