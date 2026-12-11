@@ -104,4 +104,17 @@ type NewTask = Omit<Task, "id">;
 
 type ReadonlyTask = Readonly<Task>;
 
+interface user {
+  id: number;
+  name: string;
+  email: string;
+  age: number;
+}
+
+type UserPreview = Pick<user, "id" | "name">;
+
+type CreateUser = Omit<user, "id">;
+
+type UpdateUser = Partial<user>;
+
 
